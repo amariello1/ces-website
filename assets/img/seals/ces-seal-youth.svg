@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <path id="t-youth" d="M 38 120 A 82 82 0 0 1 202 120"/>
+    <path id="b-youth" d="M 30 120 A 90 90 0 0 0 210 120"/>
+  </defs>
+  <circle cx="120" cy="120" r="116" fill="#2F5D3A"/>
+  <circle cx="120" cy="120" r="108" fill="none" stroke="#E8B931" stroke-width="3"/>
+  <circle cx="120" cy="120" r="70" fill="none" stroke="#FAF7F0" stroke-width="1.5" stroke-dasharray="3 4" opacity=".7"/>
+  <g font-family="Montserrat, 'Arial Black', Arial, 'Liberation Sans', sans-serif" font-weight="800" fill="#FAF7F0" letter-spacing="2">
+    <text font-size="13"><textPath href="#t-youth" startOffset="50%" text-anchor="middle">MADE BY CES YOUTH</textPath></text>
+    <text font-size="12" dy="0"><textPath href="#b-youth" startOffset="50%" text-anchor="middle" dominant-baseline="hanging">FARMINGTON · MAINE</textPath></text>
+  </g>
+  <circle cx="31" cy="120" r="3.5" fill="#E8B931"/><circle cx="209" cy="120" r="3.5" fill="#E8B931"/>
+  <g transform="translate(95,62) scale(.5)"><g stroke="#FAF7F0" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+          <path d="M28 76 L66 30 L76 38 L38 84 L24 88 Z"/><path d="M60 37 L70 45"/>
+          <path d="M72 78 L40 44"/><circle cx="34" cy="38" r="10"/><path d="M28 32 L38 42" stroke-width="7" stroke="#FAF7F0"/>
+          </g><path d="M78 12 l3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3z" fill="#FAF7F0"/></g>
+  <g font-family="Montserrat, 'Arial Black', Arial, 'Liberation Sans', sans-serif" font-weight="900" fill="#FAF7F0" letter-spacing="1"><text x="120" y="148" text-anchor="middle" font-size="25">YOUTH</text><text x="120" y="175" text-anchor="middle" font-size="25">MADE</text></g>
+</svg>

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cesmaine.org/sitemap.xml

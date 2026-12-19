@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <path id="t-maine" d="M 38 120 A 82 82 0 0 1 202 120"/>
+    <path id="b-maine" d="M 30 120 A 90 90 0 0 0 210 120"/>
+  </defs>
+  <circle cx="120" cy="120" r="116" fill="#245E8F"/>
+  <circle cx="120" cy="120" r="108" fill="none" stroke="#F2D27A" stroke-width="3"/>
+  <circle cx="120" cy="120" r="70" fill="none" stroke="#FAF7F0" stroke-width="1.5" stroke-dasharray="3 4" opacity=".7"/>
+  <g font-family="Montserrat, 'Arial Black', Arial, 'Liberation Sans', sans-serif" font-weight="800" fill="#FAF7F0" letter-spacing="2">
+    <text font-size="13"><textPath href="#t-maine" startOffset="50%" text-anchor="middle">PROUDLY MADE IN</textPath></text>
+    <text font-size="10.5" dy="0"><textPath href="#b-maine" startOffset="50%" text-anchor="middle" dominant-baseline="hanging">THE PINE TREE STATE</textPath></text>
+  </g>
+  <circle cx="31" cy="120" r="3.5" fill="#F2D27A"/><circle cx="209" cy="120" r="3.5" fill="#F2D27A"/>
+  <g transform="translate(95,62) scale(.5)"><path d="M10 86 L36 52 L50 68 L64 48 L90 86 Z" fill="#FAF7F0" opacity=".45"/>
+          <path d="M50 18 L64 40 H57 L70 58 H60 L74 78 H26 L40 58 H30 L43 40 H36 Z" fill="#FAF7F0"/><rect x="46" y="76" width="8" height="12" fill="#FAF7F0"/>
+          <path d="M82 10 l2.5 7 7 2.5 -7 2.5 -2.5 7 -2.5 -7 -7 -2.5 7 -2.5z" fill="#FAF7F0"/></g>
+  <g font-family="Montserrat, 'Arial Black', Arial, 'Liberation Sans', sans-serif" font-weight="900" fill="#FAF7F0" letter-spacing="1"><text x="120" y="148" text-anchor="middle" font-size="25">MAINE</text><text x="120" y="175" text-anchor="middle" font-size="25">MADE</text></g>
+</svg>

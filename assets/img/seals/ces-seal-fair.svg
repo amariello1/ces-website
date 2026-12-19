@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <path id="t-fair" d="M 38 120 A 82 82 0 0 1 202 120"/>
+    <path id="b-fair" d="M 30 120 A 90 90 0 0 0 210 120"/>
+  </defs>
+  <circle cx="120" cy="120" r="116" fill="#5E3F7E"/>
+  <circle cx="120" cy="120" r="108" fill="none" stroke="#E6D6F2" stroke-width="3"/>
+  <circle cx="120" cy="120" r="70" fill="none" stroke="#FAF7F0" stroke-width="1.5" stroke-dasharray="3 4" opacity=".7"/>
+  <g font-family="Montserrat, 'Arial Black', Arial, 'Liberation Sans', sans-serif" font-weight="800" fill="#FAF7F0" letter-spacing="2">
+    <text font-size="13"><textPath href="#t-fair" startOffset="50%" text-anchor="middle">FAIR TRADE</textPath></text>
+    <text font-size="10.5" dy="0"><textPath href="#b-fair" startOffset="50%" text-anchor="middle" dominant-baseline="hanging">THIRD-PARTY VERIFIED</textPath></text>
+  </g>
+  <circle cx="31" cy="120" r="3.5" fill="#E6D6F2"/><circle cx="209" cy="120" r="3.5" fill="#E6D6F2"/>
+  <g transform="translate(95,62) scale(.5)"><g stroke="#FAF7F0" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M50 16 V82"/><path d="M34 86 H66"/><path d="M18 30 H82"/>
+          <path d="M18 30 L8 56 H28 Z"/><path d="M82 30 L72 56 H92 Z"/><path d="M6 56 C 8 66 28 66 30 56" fill="#FAF7F0"/>
+          <path d="M70 56 C 72 66 92 66 94 56" fill="#FAF7F0"/></g><circle cx="50" cy="16" r="5" fill="#FAF7F0"/></g>
+  <g font-family="Montserrat, 'Arial Black', Arial, 'Liberation Sans', sans-serif" font-weight="900" fill="#FAF7F0" letter-spacing="1"><text x="120" y="156" text-anchor="middle" font-size="24">CERTIFIED</text></g>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <path id="t-merch" d="M 38 120 A 82 82 0 0 1 202 120"/>
+    <path id="b-merch" d="M 30 120 A 90 90 0 0 0 210 120"/>
+  </defs>
+  <circle cx="120" cy="120" r="116" fill="#3D3D3D"/>
+  <circle cx="120" cy="120" r="108" fill="none" stroke="#E8B931" stroke-width="3"/>
+  <circle cx="120" cy="120" r="70" fill="none" stroke="#FAF7F0" stroke-width="1.5" stroke-dasharray="3 4" opacity=".7"/>
+  <g font-family="Montserrat, 'Arial Black', Arial, 'Liberation Sans', sans-serif" font-weight="800" fill="#FAF7F0" letter-spacing="2">
+    <text font-size="13"><textPath href="#t-merch" startOffset="50%" text-anchor="middle">OFFICIAL CES GEAR</textPath></text>
+    <text font-size="12" dy="0"><textPath href="#b-merch" startOffset="50%" text-anchor="middle" dominant-baseline="hanging">WEAR THE MISSION</textPath></text>
+  </g>
+  <circle cx="31" cy="120" r="3.5" fill="#E8B931"/><circle cx="209" cy="120" r="3.5" fill="#E8B931"/>
+  <g transform="translate(95,62) scale(.5)"><path d="M34 14 L16 24 L6 44 L20 50 L24 42 V88 H76 V42 L80 50 L94 44 L84 24 L66 14 C 62 22 38 22 34 14 Z" fill="#FAF7F0"/>
+          <path d="M50 40 L58 52 H54 L61 63 H39 L46 52 H42 Z" fill="#FAF7F0"/></g>
+  <g font-family="Montserrat, 'Arial Black', Arial, 'Liberation Sans', sans-serif" font-weight="900" fill="#FAF7F0" letter-spacing="1"><text x="120" y="148" text-anchor="middle" font-size="25">CES</text><text x="120" y="175" text-anchor="middle" font-size="25">MERCH</text></g>
+</svg>

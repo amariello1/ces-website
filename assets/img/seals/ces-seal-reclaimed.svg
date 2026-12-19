@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+  <defs>
+    <path id="t-reclaimed" d="M 38 120 A 82 82 0 0 1 202 120"/>
+    <path id="b-reclaimed" d="M 30 120 A 90 90 0 0 0 210 120"/>
+  </defs>
+  <circle cx="120" cy="120" r="116" fill="#2E7D74"/>
+  <circle cx="120" cy="120" r="108" fill="none" stroke="#CDE8E3" stroke-width="3"/>
+  <circle cx="120" cy="120" r="70" fill="none" stroke="#FAF7F0" stroke-width="1.5" stroke-dasharray="3 4" opacity=".7"/>
+  <g font-family="Montserrat, 'Arial Black', Arial, 'Liberation Sans', sans-serif" font-weight="800" fill="#FAF7F0" letter-spacing="2">
+    <text font-size="12"><textPath href="#t-reclaimed" startOffset="50%" text-anchor="middle">GIVEN A SECOND LIFE</textPath></text>
+    <text font-size="12" dy="0"><textPath href="#b-reclaimed" startOffset="50%" text-anchor="middle" dominant-baseline="hanging">NOTHING WASTED</textPath></text>
+  </g>
+  <circle cx="31" cy="120" r="3.5" fill="#CDE8E3"/><circle cx="209" cy="120" r="3.5" fill="#CDE8E3"/>
+  <g transform="translate(95,64) scale(2.08)" stroke="#FAF7F0" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M7 19H4.815a1.83 1.83 0 0 1-1.57-.881 1.785 1.785 0 0 1-.004-1.784L7.196 9.5"/>
+    <path d="M11 19h8.203a1.83 1.83 0 0 0 1.556-.89 1.784 1.784 0 0 0 0-1.775l-1.226-2.12"/>
+    <path d="m14 16-3 3 3 3"/>
+    <path d="M8.293 13.596 7.196 9.5 3.1 10.598"/>
+    <path d="m9.344 5.811 1.093-1.892A1.83 1.83 0 0 1 11.985 3a1.784 1.784 0 0 1 1.546.888l3.943 6.843"/>
+    <path d="m13.378 9.633 4.096 1.098 1.097-4.096"/>
+  </g>
+  <g font-family="Montserrat, 'Arial Black', Arial, 'Liberation Sans', sans-serif" font-weight="900" fill="#FAF7F0" letter-spacing="1"><text x="120" y="148" text-anchor="middle" font-size="18">RECYCLED</text><text x="120" y="169" text-anchor="middle" font-size="16">&amp; RECLAIMED</text></g>
+</svg>
